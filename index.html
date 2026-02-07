@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Ranya — Our Moments</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+margin:0;
+background:#0b0b12;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+color:white;
+overflow-x:hidden;
+}
+
+.wrap{
+max-width:640px;
+margin:auto;
+padding:40px 18px 80px;
+}
+
+.scene{
+opacity:0;
+transform:translateY(30px);
+animation:show 1s forwards;
+margin-bottom:36px;
+}
+
+.scene:nth-child(1){animation-delay:.4s}
+.scene:nth-child(2){animation-delay:1.2s}
+.scene:nth-child(3){animation-delay:2s}
+.scene:nth-child(4){animation-delay:2.8s}
+.scene:nth-child(5){animation-delay:3.6s}
+
+@keyframes show{
+to{opacity:1; transform:none}
+}
+
+.card{
+background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+border-radius:22px;
+padding:26px;
+border:1px solid rgba(255,255,255,.08);
+box-shadow:0 25px 70px rgba(0,0,0,.6);
+}
+
+.tag{
+font-size:12px;
+letter-spacing:1px;
+opacity:.6;
+margin-bottom:10px;
+}
+
+.title{
+font-size:22px;
+font-weight:600;
+margin-bottom:10px;
+color:#ff6fa5;
+}
+
+.text{
+line-height:1.8;
+font-size:17px;
+opacity:.95;
+}
+
+.balloon{
+font-size:34px;
+animation:float 3s ease-in-out infinite;
+display:inline-block;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+.final{
+text-align:center;
+font-size:24px;
+font-weight:700;
+color:#ff6fa5;
+margin-top:30px;
+}
+
+button{
+margin-top:16px;
+width:100%;
+padding:16px;
+border-radius:14px;
+border:none;
+font-size:18px;
+font-weight:600;
+background:#ff4d88;
+color:white;
+}
+
+.hidden{
+display:none;
+}
+
+.reveal{
+margin-top:20px;
+padding:18px;
+border-radius:14px;
+background:rgba(255,77,136,.12);
+border:1px solid rgba(255,77,136,.3);
+line-height:1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<!-- INTRO -->
+<div class="scene card">
+<div class="tag">A SMALL TIMELINE</div>
+<div class="title">This isn’t a message.</div>
+<div class="text">
+It’s a walk.<br>
+Through moments you may not realize<br>
+I never forgot.
+</div>
+</div>
+
+<!-- WESTSIDE -->
+<div class="scene card">
+<div class="tag">FIRST VISIT — WESTSIDE</div>
+<div class="title">The Balloon <span class="balloon">🎈</span></div>
+<div class="text">
+Remember that day?<br>
+Westside.<br><br>
+You were just being you.<br>
+I was pretending to be normal.<br><br>
+But inside — it already mattered.<br>
+Giving you that balloon wasn’t random.<br>
+It was my first quiet way of saying —<br>
+<span style="color:#ff6fa5">you’re special to me.</span>
+</div>
+</div>
+
+<!-- BENNE DOSA -->
+<div class="scene card">
+<div class="tag">FIRST DATE</div>
+<div class="title">Benne Dosa</div>
+<div class="text">
+Not a luxury place.<br>
+Not a movie scene.<br><br>
+Just Benne dosa.<br>
+Real conversation.<br>
+Real laughs.<br><br>
+No performance.<br>
+No filters.<br>
+Just us sitting there — easy.
+</div>
+</div>
+
+<!-- FEELING -->
+<div class="scene card">
+<div class="tag">WHAT YOU DON’T SEE</div>
+<div class="title">Small Moments Win</div>
+<div class="text">
+People wait for big events.<br>
+I noticed the small ones.<br><br>
+How you react.<br>
+How you listen.<br>
+How you exist.<br><br>
+That’s where I started choosing you.
+</div>
+</div>
+
+<!-- BUTTON REVEAL -->
+<div class="scene card">
+<div class="tag">OPEN THIS</div>
+<div class="title">One More Thing</div>
+
+<button onclick="showMsg()">Tap here</button>
+
+<div id="msg" class="reveal hidden">
+I didn’t want to send a text.<br>
+I built this so you could feel the effort.<br><br>
+
+I choose you — not casually.<br>
+Not temporarily.<br>
+Intentionally.<br><br>
+
+<b>Will you be my Valentine, Ranya?</b><br><br>
+
+— Jainam
+</div>
+
+</div>
+
+</div>
+
+<script>
+function showMsg(){
+document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
